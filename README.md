@@ -2,20 +2,20 @@
 
 This is my first ever game, developed in one week using Python and Pygame
 
----
+<br>
 
 ## 🎮 | How it works
 - Use '**A**' and '**D**' or the **Arrow-Keys** to move
 - Don't get hit by the falling obstacles, otherwise the game is over!
 
----
+<br>
 
 ## 🖼️ | Preview
 
 ![Gameplay Demo](graphics/github-preview-files/falldown-preview.gif)
 ![screenshot](graphics/github-preview-files/falldown-screen-preview.png)
 
----
+<br>
 
 ## 🧠 | Concepts used
 - Mixed programming approach – combining object-oriented programming (OOP) with procedural code
@@ -23,7 +23,7 @@ This is my first ever game, developed in one week using Python and Pygame
 - Constant movement regardless the frame-rate using delta time
 - Player movement animations
 
----
+<br>
 
 ## 📁 | Project Structure
 - `graphics/` - Contains all the graphics (Obstacle images, player images for animation, Both the screens) and the font
@@ -34,7 +34,7 @@ This is my first ever game, developed in one week using Python and Pygame
 - `settings.py` - fundamental preferences for the game (e.g. Screen dimensions, FPS ...)
 - `start.py` - Initializing file
 
----
+<br>
 
 ## 👨‍⚖️ | Credits
 
@@ -51,7 +51,7 @@ This is my first ever game, developed in one week using Python and Pygame
 ### 3. Other
 - The GIF was made using [ezgif](https://ezgif.com/maker)
 
----
+<br>
 
 ## 🚀 | Installation
 
@@ -79,13 +79,13 @@ pip install -r requirements.txt
 python start.py
 ```
 
----
+<br>
 
 ## 📒 | Notes
 - The application was developed using Python 3.12 and PyCharm
 - The graphics are self-made except for the font (source above)
 
----
+<br>
 
 ## 🐛 | Bugs
 - Feel free to report any bugs
